@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hariri Foundation - Heritage & Legacy</title>
+    <link rel="stylesheet" href="styles-new.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tree"></i>
+                <h2>Hariri Foundation</h2>
+                <h6>Mohammad Abo Okdeh</h6>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a>
+                
+                </li>
+               
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">The Hariri Legacy</h1>
+                <p class="hero-subtitle">Preserving Lebanese Heritage • Building Tomorrow</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('family-tree')">
+                        <i class="fas fa-sitemap"></i> Explore Family Tree
+                    </button>
+                    <button class="btn-secondary" onclick="scrollToSection('foundation-impact')">
+                        <i class="fas fa-chart-line"></i> Our Impact
+                    </button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">75+</div>
+                    <div class="stat-label">Years of Service</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1M+</div>
+                    <div class="stat-label">Lives Touched</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Family Tree Section -->
+    <section id="family-tree" class="family-tree-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Family Tree</h2>
+                <p class="section-subtitle">Generations of Leadership and Service</p>
+            </div>
+            
+            <div class="family-tree">
+                <!-- Patriarch Level -->
+                <div class="tree-level patriarch-level">
+                    <div class="family-member patriarch" data-member="rafik">
+                        <a href="https://mahaelakoum1992.github.io/raficharirifoundation" target="_blank" style="text-decoration: none; color: inherit; display: block;">
+                            <div class="member-photo">
+                                <img src="hh.png.jpg" alt="Rafik Hariri">
+                                <div class="photo-overlay">
+                                    <i class="fas fa-crown"></i>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h3>home</h3>
+                                <p> developed by <br>Rand w Houssam el cheikh</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Second Generation -->
+                <div class="tree-level children-level">
+                    <div class="family-member" data-member="saad">
+                        <a href="https://mahaelakoum1992.github.io/ciscocenter" target="_blank" style="text-decoration: none; color: inherit; display: block;">
+                            <div class="member-photo">
+                                <img src="m.png.jpg" alt="Saad Hariri">
+                                <div class="photo-overlay">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h3>AL Markaz</h3>
+                                <p>developed by<br>Maha el akoum</p>
+                            </div>
+                        </a>
+                    </div>
+
+
+                    
+                    <div class="family-member" data-member="bahaa">
+                        <a href="https://mud0sx86.github.io/HFCNAFinal/hfcnapagefinalv58.html" target="_blank" style="text-decoration: none; color: inherit; display: block;">
+                            <div class="member-photo">
+                                <img src="cc.png.jpg" alt="Cisco Center">
+                                <div class="photo-overlay">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h3>Cisco Center</h3>
+                                <p>developed by<br>Mohamad Abou Zainab</p>
+                            </div>
+                        </a>
+                    </div>
+                    
+
+
+                    
+                    <div class="family-member" data-member="ayman">
+                        <a href="https://mohamadabookdeh61-glitch.github.io/rr" target="_blank" style="text-decoration: none; color: inherit; display: block;">
+                            <div class="member-photo">
+                                <img src="a.png.png" alt="Ola Center">
+                                <div class="photo-overlay">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h3>Ola Center</h3>
+                                <p>developed by<br>Mohamad Abo okdeh</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tree Connections -->
+                <svg class="tree-connections" viewBox="0 0 800 400">
+                    <path d="M400 120 L400 180" stroke="#8b4513" stroke-width="3" opacity="0.6"/>
+                    <path d="M200 180 L600 180" stroke="#8b4513" stroke-width="3" opacity="0.6"/>
+                    <path d="M200 180 L200 220" stroke="#8b4513" stroke-width="3" opacity="0.6"/>
+                    <path d="M400 180 L400 220" stroke="#8b4513" stroke-width="3" opacity="0.6"/>
+                    <path d="M600 180 L600 220" stroke="#8b4513" stroke-width="3" opacity="0.6"/>
+                </svg>
+            </div>
+        </div>
+ 
+    <!-- Foundation Impact Section -->
+    <section id="foundation-impact" class="foundation-impact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Foundation Impact in Lebanon</h2>
+                <p class="section-subtitle">Building a Better Tomorrow for All Lebanese</p>
+            </div>
+            
+            <div class="impact-tree">
+                <div class="impact-branch" data-aos="zoom-in">
+                    <div class="impact-node education">
+                        <div class="node-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Education</h3>
+                        <div class="percentage">35%</div>
+                        <p>Schools & Universities</p>
+                        <div class="impact-details">
+                            <span>150+ Schools</span>
+                            <span>50,000+ Students</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="impact-branch" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="impact-node healthcare">
+                        <div class="node-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Healthcare</h3>
+                        <div class="percentage">28%</div>
+                        <p>Medical Centers</p>
+                        <div class="impact-details">
+                            <span>25+ Hospitals</span>
+                            <span>1M+ Patients</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="impact-branch" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="impact-node infrastructure">
+                        <div class="node-icon">
+                            <i class="fas fa-city"></i>
+                        </div>
+                        <h3>Infrastructure</h3>
+                        <div class="percentage">22%</div>
+                        <p>Development Projects</p>
+                        <div class="impact-details">
+                            <span>100+ Projects</span>
+                            <span>All Regions</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="impact-branch" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="impact-node social">
+                        <div class="node-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>Social Services</h3>
+                        <div class="percentage">15%</div>
+                        <p>Community Programs</p>
+                        <div class="impact-details">
+                            <span>200+ Programs</span>
+                            <span>500K+ Beneficiaries</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script-new.js"></script>
+</body>
+</html>
